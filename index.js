@@ -1,1 +1,3 @@
-condole.log("hello git")
+function greet() {
+  console.log("Hello from the remote branch")
+}
